@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ProCalc</string>
+    <string name="history_title">History</string>
+    <string name="clear_history">Clear</string>
+    <string name="no_history">No calculation history yet</string>
+    <string name="error">Error</string>
+</resources>

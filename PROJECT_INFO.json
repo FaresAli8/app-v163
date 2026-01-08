@@ -1,0 +1,8 @@
+{
+    "projectName": "ProCalc",
+    "packageName": "com.example.procalc",
+    "description": "Professional Scientific Calculator with History and Dark Mode",
+    "sdkVersion": "34",
+    "language": "Kotlin",
+    "framework": "Jetpack Compose"
+}
